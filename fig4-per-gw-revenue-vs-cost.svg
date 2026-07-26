@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="344" viewBox="0 0 880 344" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="880" height="344" fill="#fcfcfb"/>
+
+  <text x="48" y="42" font-size="19" font-weight="600" fill="#0b0b0b">每 GW 算力：收入側與成本側的區間重疊</text>
+  <text x="48" y="66" font-size="13.5" fill="#52514e">單位：億美元／GW／年。成本側為維持 50% 毛利所需之收入；兩者重疊處即獲利空間的臨界帶。</text>
+
+  <!-- overlap band -->
+  <rect x="426.4" y="112" width="67.3" height="126" fill="#898781" opacity="0.13"/>
+  <text x="460" y="106" font-size="12.5" font-weight="600" fill="#52514e" text-anchor="middle">重疊 250–300</text>
+
+  <!-- gridlines -->
+  <g stroke="#e1e0d9" stroke-width="1">
+    <line x1="90" y1="112" x2="90" y2="248"/>
+    <line x1="224.5" y1="112" x2="224.5" y2="248"/>
+    <line x1="359.1" y1="112" x2="359.1" y2="248"/>
+    <line x1="628.2" y1="112" x2="628.2" y2="248"/>
+    <line x1="762.7" y1="112" x2="762.7" y2="248"/>
+  </g>
+
+  <!-- revenue range bar: 250–500 -->
+  <rect x="426.4" y="128" width="336.3" height="34" rx="4" fill="#2a78d6"/>
+  <text x="414" y="150" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">250</text>
+  <text x="775" y="150" font-size="13" font-weight="600" fill="#0b0b0b">500</text>
+  <text x="435" y="150" font-size="12.5" fill="#ffffff" dominant-baseline="middle">收入側　SemiAnalysis 250　→　NVIDIA 500</text>
+
+  <!-- cost range bar: 190–300 -->
+  <rect x="345.6" y="188" width="148" height="34" rx="4" fill="#eb6834"/>
+  <text x="333" y="210" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">190</text>
+  <text x="506" y="210" font-size="13" font-weight="600" fill="#0b0b0b">300</text>
+  <text x="355" y="210" font-size="12.5" fill="#ffffff" dominant-baseline="middle">成本側　所需收入</text>
+
+  <!-- axis -->
+  <line x1="90" y1="248" x2="830" y2="248" stroke="#c3c2b7" stroke-width="1"/>
+  <g font-size="12" fill="#898781" text-anchor="middle">
+    <text x="90" y="268">0</text>
+    <text x="224.5" y="268">100</text>
+    <text x="359.1" y="268">200</text>
+    <text x="493.6" y="268">300</text>
+    <text x="628.2" y="268">400</text>
+    <text x="762.7" y="268">500</text>
+  </g>
+
+  <!-- legend -->
+  <g font-size="12.5" fill="#52514e">
+    <rect x="48" y="288" width="11" height="11" rx="2" fill="#2a78d6"/>
+    <text x="66" y="298">收入側：每 GW 年 token 收入估計</text>
+    <rect x="330" y="288" width="11" height="11" rx="2" fill="#eb6834"/>
+    <text x="348" y="298">成本側：維持 50% 毛利所需收入（R = 2K(0.2+s)）</text>
+  </g>
+
+  <text x="832" y="328" font-size="11.5" fill="#898781" text-anchor="end">來源：§4.3；NVIDIA、SemiAnalysis</text>
+</svg>

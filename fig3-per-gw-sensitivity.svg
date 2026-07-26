@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="464" viewBox="0 0 784 464" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="784" height="464" fill="#fcfcfb"/>
+  <text x="48" y="42" font-size="19" font-weight="600" fill="#0b0b0b">每 GW 年所需收入 R 之敏感度：capex(K) × 營運成本率(s)</text>
+  <text x="48" y="66" font-size="13.5" fill="#52514e">R = (K/L + sK)/(1−m)，固定 L=5 年、m=50% ⇒ R = 2K(0.2+s)。單位：億美元／GW／年。</text>
+  <rect x="151" y="109" width="80" height="44" rx="3" fill="#b7d3f6"/>
+  <text x="191" y="131" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">224</text>
+  <rect x="233" y="109" width="80" height="44" rx="3" fill="#9ec5f4"/>
+  <text x="273" y="131" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">256</text>
+  <rect x="315" y="109" width="80" height="44" rx="3" fill="#86b6ef"/>
+  <text x="355" y="131" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">288</text>
+  <rect x="397" y="109" width="80" height="44" rx="3" fill="#5598e7"/>
+  <text x="437" y="131" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">320</text>
+  <rect x="479" y="109" width="80" height="44" rx="3" fill="#2a78d6"/>
+  <text x="519" y="131" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">352</text>
+  <rect x="561" y="109" width="80" height="44" rx="3" fill="#1c5cab"/>
+  <text x="601" y="131" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">384</text>
+  <rect x="643" y="109" width="80" height="44" rx="3" fill="#104281"/>
+  <text x="683" y="131" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">416</text>
+  <text x="136" y="131" font-size="13" fill="#0b0b0b" text-anchor="end" dominant-baseline="middle">12%</text>
+  <rect x="151" y="155" width="80" height="44" rx="3" fill="#b7d3f6"/>
+  <text x="191" y="177" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">210</text>
+  <rect x="233" y="155" width="80" height="44" rx="3" fill="#9ec5f4"/>
+  <text x="273" y="177" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">240</text>
+  <rect x="315" y="155" width="80" height="44" rx="3" fill="#86b6ef"/>
+  <text x="355" y="177" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">270</text>
+  <rect x="397" y="155" width="80" height="44" rx="3" fill="#5598e7"/>
+  <text x="437" y="177" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">300</text>
+  <rect x="479" y="155" width="80" height="44" rx="3" fill="#2a78d6"/>
+  <text x="519" y="177" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">330</text>
+  <rect x="561" y="155" width="80" height="44" rx="3" fill="#1c5cab"/>
+  <text x="601" y="177" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">360</text>
+  <rect x="643" y="155" width="80" height="44" rx="3" fill="#104281"/>
+  <text x="683" y="177" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">390</text>
+  <text x="136" y="177" font-size="13" fill="#0b0b0b" text-anchor="end" dominant-baseline="middle">10%</text>
+  <rect x="151" y="201" width="80" height="44" rx="3" fill="#cde2fb"/>
+  <text x="191" y="223" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">196</text>
+  <rect x="233" y="201" width="80" height="44" rx="3" fill="#b7d3f6"/>
+  <text x="273" y="223" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">224</text>
+  <rect x="315" y="201" width="80" height="44" rx="3" fill="#9ec5f4"/>
+  <text x="355" y="223" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">252</text>
+  <rect x="397" y="201" width="80" height="44" rx="3" fill="#86b6ef"/>
+  <text x="437" y="223" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">280</text>
+  <rect x="479" y="201" width="80" height="44" rx="3" fill="#5598e7"/>
+  <text x="519" y="223" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">308</text>
+  <rect x="561" y="201" width="80" height="44" rx="3" fill="#2a78d6"/>
+  <text x="601" y="223" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">336</text>
+  <rect x="643" y="201" width="80" height="44" rx="3" fill="#1c5cab"/>
+  <text x="683" y="223" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">364</text>
+  <text x="136" y="223" font-size="13" fill="#0b0b0b" text-anchor="end" dominant-baseline="middle">8%</text>
+  <rect x="151" y="247" width="80" height="44" rx="3" fill="#cde2fb"/>
+  <text x="191" y="269" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">182</text>
+  <rect x="233" y="247" width="80" height="44" rx="3" fill="#b7d3f6"/>
+  <text x="273" y="269" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">208</text>
+  <rect x="315" y="247" width="80" height="44" rx="3" fill="#9ec5f4"/>
+  <text x="355" y="269" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">234</text>
+  <rect x="397" y="247" width="80" height="44" rx="3" fill="#9ec5f4"/>
+  <text x="437" y="269" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">260</text>
+  <rect x="479" y="247" width="80" height="44" rx="3" fill="#86b6ef"/>
+  <text x="519" y="269" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">286</text>
+  <rect x="561" y="247" width="80" height="44" rx="3" fill="#5598e7"/>
+  <text x="601" y="269" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">312</text>
+  <rect x="643" y="247" width="80" height="44" rx="3" fill="#2a78d6"/>
+  <text x="683" y="269" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">338</text>
+  <text x="136" y="269" font-size="13" fill="#0b0b0b" text-anchor="end" dominant-baseline="middle">6%</text>
+  <rect x="151" y="293" width="80" height="44" rx="3" fill="#cde2fb"/>
+  <text x="191" y="315" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">168</text>
+  <rect x="233" y="293" width="80" height="44" rx="3" fill="#cde2fb"/>
+  <text x="273" y="315" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">192</text>
+  <rect x="315" y="293" width="80" height="44" rx="3" fill="#b7d3f6"/>
+  <text x="355" y="315" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">216</text>
+  <rect x="397" y="293" width="80" height="44" rx="3" fill="#9ec5f4"/>
+  <text x="437" y="315" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">240</text>
+  <rect x="479" y="293" width="80" height="44" rx="3" fill="#86b6ef"/>
+  <text x="519" y="315" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">264</text>
+  <rect x="561" y="293" width="80" height="44" rx="3" fill="#86b6ef"/>
+  <text x="601" y="315" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle" dominant-baseline="middle">288</text>
+  <rect x="643" y="293" width="80" height="44" rx="3" fill="#5598e7"/>
+  <text x="683" y="315" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">312</text>
+  <text x="136" y="315" font-size="13" fill="#0b0b0b" text-anchor="end" dominant-baseline="middle">4%</text>
+  <text x="191" y="360" font-size="13" fill="#0b0b0b" text-anchor="middle">350</text>
+  <text x="273" y="360" font-size="13" fill="#0b0b0b" text-anchor="middle">400</text>
+  <text x="355" y="360" font-size="13" fill="#0b0b0b" text-anchor="middle">450</text>
+  <text x="437" y="360" font-size="13" fill="#0b0b0b" text-anchor="middle">500</text>
+  <text x="519" y="360" font-size="13" fill="#0b0b0b" text-anchor="middle">550</text>
+  <text x="601" y="360" font-size="13" fill="#0b0b0b" text-anchor="middle">600</text>
+  <text x="683" y="360" font-size="13" fill="#0b0b0b" text-anchor="middle">650</text>
+  <text x="437" y="384" font-size="12.5" fill="#52514e" text-anchor="middle">每 GW capex　K（億美元）</text>
+  <text x="136" y="94" font-size="12.5" fill="#52514e" text-anchor="end">s</text>
+  <text x="48" y="402" font-size="12.5" fill="#52514e">§4.3 交叉檢核區間 190–300 為左上（低 K、高 s）至右下（高 K、低 s）之對角帶。</text>
+  <text x="48" y="422" font-size="12.5" fill="#52514e">常見引用之 300 億需 K≈600 且 s≈5%，或 K≈500 且 s≈10%，屬偏高成本情境。</text>
+  <text x="736" y="448" font-size="11.5" fill="#898781" text-anchor="end">來源：本文每 GW 模型，見 §4.3 與附錄 C</text>
+</svg>
